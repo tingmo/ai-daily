@@ -83,6 +83,99 @@
       .join("");
   }
 
+  /* ---------------- 手机端摘要卡片 ---------------- */
+  function renderMobileCards() {
+    const short = (text, max = 46) => {
+      const value = String(text || "").replace(/\s+/g, " ").trim();
+      return value.length > max ? value.slice(0, max) + "…" : value;
+    };
+    const firstPoint = (text, max = 72) => short(String(text || "").split(/[；。]/)[0], max);
+    const aiFlow = (DATA.conceptFlow || []).find((x) => x.name.includes("AI")) || DATA.conceptFlow[0];
+    const history = (DATA.history || []).filter((h) => h.aiNetInflow != null);
+    const prev = history.length > 1 ? history[history.length - 2].aiNetInflow : null;
+    const delta = prev == null || aiFlow == null ? null : aiFlow.value - prev;
+    const tone = aiFlow && aiFlow.value >= 0 ? "up-text" : "down-text";
+
+    $("m-flow-value").textContent = aiFlow ? `${fmtNum(aiFlow.value, 1)} 亿` : "—";
+    $("m-flow-value").className = `m-value ${tone}`;
+    $("m-flow-caption").textContent = delta == null
+      ? "点击查看原因与去向"
+      : aiFlow.value < 0
+        ? `较前日${delta >= 0 ? "收窄" : "扩大"} ${fmtNum(Math.abs(delta), 1)} 亿`
+        : `较前日${delta >= 0 ? "增加" : "减少"} ${fmtNum(Math.abs(delta), 1)} 亿`;
+
+    const points = (DATA.keyPoints || [])
+      .slice(0, 3)
+      .map((p) => `<div class="m-point"><b>${p.label}</b>${short(p.text, 46)}</div>`)
+      .join("");
+    $("m-flow-body").innerHTML = `
+      <p>${firstPoint(DATA.brief ? DATA.brief.paragraph : DATA.analysis, 78)}。</p>
+      <div class="m-points">${points}</div>
+      <a class="m-source-link" href="./data.js" target="_blank" rel="noopener">查看数据源 ↗</a>`;
+
+    const news = DATA.news || [];
+    $("m-news-value").textContent = `${news.length} 条`;
+    $("m-news-caption").textContent = news[0] ? `${news[0].tag} · ${news[0].title}` : "暂无高相关新闻";
+    $("m-news-body").innerHTML = news
+      .slice(0, 4)
+      .map(
+        (n) => `<article class="m-news">
+          <div class="m-news-title"><a href="${n.url}" target="_blank" rel="noopener noreferrer">${short(n.title, 36)}</a></div>
+          <div class="m-news-summary">${short(n.summary, 52)}</div>
+          <div class="m-meta">${n.time || ""} · ${n.source || ""}</div>
+        </article>`
+      )
+      .join("") + (news.length > 4 ? `<div class="m-meta">已按相关度显示前4条，共${news.length}条</div>` : "");
+
+    const concepts = DATA.conceptFlow || [];
+    const compactConcepts = [
+      ...concepts.slice(0, 1),
+      ...concepts.filter((d) => d.value > 0).slice(1, 4),
+      ...concepts.filter((d) => d.value < 0).sort((a, b) => a.value - b.value).slice(0, 2),
+    ];
+    const conceptRows = compactConcepts
+      .map((d) => `<div class="m-row"><span>${short(d.name, 16)}</span><strong class="${clsOf(d.value)}">${d.value > 0 ? "+" : ""}${fmtNum(d.value, 1)} 亿</strong></div>`)
+      .join("");
+    const stockRows = (DATA.stockFlowTop || [])
+      .slice(0, 5)
+      .map(
+        (s) => `<div class="m-row"><span>${s.name}${s.change == null ? "" : ` <small class="${clsOf(s.change)}">${fmtPct(s.change)}</small>`}</span><strong class="${clsOf(s.value)}">${s.value > 0 ? "+" : ""}${fmtNum(s.value, 1)} 亿</strong></div>`
+      )
+      .join("");
+    const inflowNames = concepts
+      .filter((d) => d.value > 0 && !d.name.includes("AI板块"))
+      .slice(0, 3)
+      .map((d) => d.name.split("（")[0])
+      .join("、");
+    const outflowNames = concepts
+      .filter((d) => d.value < 0)
+      .sort((a, b) => a.value - b.value)
+      .slice(0, 3)
+      .map((d) => d.name.split("（")[0])
+      .join("、");
+    $("m-route-value").textContent = aiFlow && aiFlow.value < 0 ? "资金流出" : "资金流入";
+    $("m-route-caption").textContent = aiFlow && aiFlow.value >= 0
+      ? `${inflowNames || "AI主线"}获资金回补`
+      : `${outflowNames || "AI硬件"}承压`;
+    $("m-route-body").innerHTML = `
+      <div class="m-sub">概念资金 · 亿元</div>${conceptRows}
+      <div class="m-sub">个股关注 · 亿元</div>${stockRows}
+      <div class="m-meta">${short(DATA.sourcesNote, 70)}</div>`;
+
+    const aiIndex = (DATA.market || []).find((m) => m.name.includes("人工智能")) || DATA.market[0];
+    $("m-market-value").textContent = aiIndex ? fmtPct(aiIndex.change) : "—";
+    $("m-market-value").className = `m-value ${aiIndex ? clsOf(aiIndex.change) : ""}`;
+    $("m-market-caption").textContent = `AI指数 ${aiIndex && aiIndex.price != null ? fmtNum(aiIndex.price) : "—"} · 舆情 ${DATA.sentiment.score}`;
+    const marketRows = (DATA.market || [])
+      .map((m) => `<div class="m-row"><span>${m.name}</span><strong class="${clsOf(m.change)}">${m.price == null ? "—" : fmtNum(m.price)} · ${fmtPct(m.change)}</strong></div>`)
+      .join("");
+    $("m-market-body").innerHTML = `
+      <div class="m-sub">行情</div>${marketRows}
+      <div class="m-sub">舆情 ${DATA.sentiment.score} · ${DATA.sentiment.level} · 较前日 ${DATA.sentiment.change > 0 ? "+" : ""}${DATA.sentiment.change}</div>
+      <p>${short(DATA.sentiment.summary, 64)}</p>
+      <a class="m-source-link" href="./data.js" target="_blank" rel="noopener">查看核验数据 ↗</a>`;
+  }
+
   /* ---------------- 行情跑马灯 ---------------- */
   function renderTicker() {
     const item = (m) => `<span class="ticker-item">
@@ -513,6 +606,7 @@
     }
     initTheme();
     renderHeader();
+    renderMobileCards();
     renderTicker();
     renderNews();
     renderSentimentMeta();

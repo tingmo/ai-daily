@@ -116,14 +116,57 @@
   </section>
 
   <!-- ==================== 核心结论 ==================== -->
-  <section class="brief" id="brief">
+  <section class="brief desktop-only" id="brief">
     <div class="brief-label">一句话结论</div>
     <h2 id="brief-title"></h2>
     <p id="brief-text"></p>
   </section>
 
+  <!-- ==================== 手机端：摘要信息块 ==================== -->
+  <section class="mobile-cards" aria-label="AI日报摘要">
+    <details class="m-card" id="m-card-flow">
+      <summary>
+        <span class="m-kicker">AI资金</span>
+        <strong class="m-value down-text" id="m-flow-value">—</strong>
+        <span class="m-caption" id="m-flow-caption">点击查看原因与去向</span>
+        <span class="m-arrow" aria-hidden="true"></span>
+      </summary>
+      <div class="m-body" id="m-flow-body"></div>
+    </details>
+
+    <details class="m-card" id="m-card-news">
+      <summary>
+        <span class="m-kicker">相关新闻</span>
+        <strong class="m-value" id="m-news-value">—</strong>
+        <span class="m-caption" id="m-news-caption">点击查看高相关事件</span>
+        <span class="m-arrow" aria-hidden="true"></span>
+      </summary>
+      <div class="m-body" id="m-news-body"></div>
+    </details>
+
+    <details class="m-card" id="m-card-route">
+      <summary>
+        <span class="m-kicker">资金路线</span>
+        <strong class="m-value" id="m-route-value">—</strong>
+        <span class="m-caption" id="m-route-caption">点击查看流出与承接方向</span>
+        <span class="m-arrow" aria-hidden="true"></span>
+      </summary>
+      <div class="m-body" id="m-route-body"></div>
+    </details>
+
+    <details class="m-card" id="m-card-market">
+      <summary>
+        <span class="m-kicker">市场状态</span>
+        <strong class="m-value" id="m-market-value">—</strong>
+        <span class="m-caption" id="m-market-caption">点击查看行情与舆情</span>
+        <span class="m-arrow" aria-hidden="true"></span>
+      </summary>
+      <div class="m-body" id="m-market-body"></div>
+    </details>
+  </section>
+
   <!-- ==================== 板块一：高相关 AI 新闻 ==================== -->
-  <section class="block" id="news">
+  <section class="block desktop-only" id="news">
     <div class="section-head">
       <span class="section-index">01</span>
       <h2>AI 新闻</h2>
@@ -138,7 +181,7 @@
   </section>
 
   <!-- ==================== 补充数据：AI 舆情指数 ==================== -->
-  <details class="fold">
+  <details class="fold desktop-only">
     <summary>补充数据：AI 舆情指数</summary>
     <section class="block" id="sentiment">
     <div class="section-head">
@@ -207,7 +250,7 @@
   </details>
 
   <!-- ==================== 板块三：板块资金流向 ==================== -->
-  <section class="block" id="flow">
+  <section class="block desktop-only" id="flow">
     <div class="section-head">
       <span class="section-index">03</span>
       <h2>板块资金流向</h2>
@@ -266,7 +309,7 @@
   </section>
 
   <!-- ==================== 补充：每日点评 ==================== -->
-  <details class="fold">
+  <details class="fold desktop-only">
     <summary>补充：每日点评</summary>
     <section class="block" id="comment">
     <div class="section-head">
@@ -285,7 +328,7 @@
   </details>
 
   <!-- ==================== 数据来源与核验 ==================== -->
-  <details class="fold" id="sources">
+  <details class="fold desktop-only" id="sources">
     <summary>数据来源与核验</summary>
     <section class="block">
     <div class="section-head">

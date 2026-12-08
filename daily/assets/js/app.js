@@ -31,14 +31,19 @@
     $("nav-date").textContent = `${DATA.date} ${DATA.weekday}`;
     $("updated-at").textContent = DATA.site.updatedAt;
     $("hero-eyebrow").textContent = `${DATA.date} ${DATA.weekday} · 收盘复盘`;
-    $("hero-title").innerHTML = `今日 AI 要闻与<br/><span class="accent">板块资金流向</span>全景`;
+    $("hero-title").innerHTML = `AI 资金今天<br/><span class="accent">流向了哪里</span>`;
     $("hero-lead").textContent = DATA.site.description;
+    if (DATA.brief) {
+      $("brief-title").textContent = DATA.brief.title;
+      $("brief-text").textContent = DATA.brief.paragraph;
+    }
 
+    const aiFlow = (DATA.conceptFlow || []).find((x) => x.name.includes("AI")) || DATA.conceptFlow[0];
     const chips = [
       { t: `最新交易日 ${DATA.tradingDay}`, strong: true },
-      { t: `新闻 ${DATA.news.length} 条` },
+      { t: `高相关新闻 ${DATA.news.length} 条` },
       { t: `舆情指数 ${DATA.sentiment.score}` },
-      { t: `AI 板块主力 ${fmtNum(DATA.conceptFlow[0].value, 0)} 亿` },
+      { t: `AI 板块主力 ${fmtNum(aiFlow.value, 1)} 亿` },
     ];
     $("hero-tags").innerHTML = chips
       .map((c) => `<span class="chip ${c.strong ? "strong" : ""}">${c.t}</span>`)
@@ -49,9 +54,9 @@
     const kpis = [
       {
         label: "AI 概念板块主力净流入",
-        value: fmtNum(DATA.conceptFlow[0].value, 0) + " 亿",
-        sub: "概念板块资金榜第 1 位",
-        tone: DATA.conceptFlow[0].value >= 0 ? "up" : "down",
+        value: fmtNum(aiFlow.value, 1) + " 亿",
+        sub: `较前交易日 ${aiFlow.value >= 0 ? "净流入" : "净流出"}`,
+        tone: aiFlow.value >= 0 ? "up" : "down",
       },
       {
         label: "人工智能指数",
@@ -61,10 +66,10 @@
       },
       { label: "AI 舆情指数", value: String(DATA.sentiment.score), sub: `${DATA.sentiment.level} · 较前日 ${DATA.sentiment.change > 0 ? "+" : ""}${DATA.sentiment.change}`, tone: "" },
       {
-        label: "资金第一行业",
+        label: "资金流出最多行业",
         value: DATA.industryFlow[0].name,
-        sub: `净流入 ${fmtNum(DATA.industryFlow[0].value, 0)} 亿元`,
-        tone: "up",
+        sub: `净流出 ${fmtNum(Math.abs(DATA.industryFlow[0].value), 0)} 亿元`,
+        tone: DATA.industryFlow[0].value >= 0 ? "up" : "down",
       },
     ];
     $("kpi-grid").innerHTML = kpis
@@ -470,6 +475,15 @@
     });
   }
 
+  /* ---------------- 折叠面板 ---------------- */
+  function initFolds() {
+    document.querySelectorAll("details.fold").forEach((detail) => {
+      detail.addEventListener("toggle", () => {
+        if (detail.open) requestAnimationFrame(rerenderCharts);
+      });
+    });
+  }
+
   /* ---------------- 滚动交互 ---------------- */
   function initScroll() {
     const top = document.querySelector(".to-top");
@@ -508,6 +522,7 @@
     renderAnalysis();
     renderSources();
     renderCharts();
+    initFolds();
     initScroll();
   });
 })();

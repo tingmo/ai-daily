@@ -83,10 +83,9 @@
 
     <nav class="nav" aria-label="主导航">
       <a href="/">← 返回博客</a>
-      <a href="#news">AI 新闻</a>
-      <a href="#sentiment">舆情指数</a>
+      <a href="#brief">核心结论</a>
+      <a href="#news">相关新闻</a>
       <a href="#flow">资金流向</a>
-      <a href="#comment">每日点评</a>
       <a href="#sources">数据来源</a>
       <span class="nav-date" id="nav-date"></span>
     </nav>
@@ -116,7 +115,14 @@
     <div class="kpi-grid" id="kpi-grid"></div>
   </section>
 
-  <!-- ==================== 板块一：AI 新闻 ==================== -->
+  <!-- ==================== 核心结论 ==================== -->
+  <section class="brief" id="brief">
+    <div class="brief-label">一句话结论</div>
+    <h2 id="brief-title"></h2>
+    <p id="brief-text"></p>
+  </section>
+
+  <!-- ==================== 板块一：高相关 AI 新闻 ==================== -->
   <section class="block" id="news">
     <div class="section-head">
       <span class="section-index">01</span>
@@ -125,14 +131,16 @@
       <span class="line"></span>
       <span class="hint" id="news-count" style="font-size:12px;color:var(--muted)"></span>
     </div>
-    <div class="section-desc">每日精选 AI 领域重要事件，覆盖产业、政策、前沿研究与海外市场。</div>
+    <div class="section-desc">只保留能影响AI产业链或A股AI资金判断的事件，每条一句话说明投资含义。</div>
 
     <div class="news-toolbar" id="news-tabs"></div>
     <div class="news-grid" id="news-grid"></div>
   </section>
 
-  <!-- ==================== 板块二：AI 舆情指数 ==================== -->
-  <section class="block" id="sentiment">
+  <!-- ==================== 补充数据：AI 舆情指数 ==================== -->
+  <details class="fold">
+    <summary>补充数据：AI 舆情指数</summary>
+    <section class="block" id="sentiment">
     <div class="section-head">
       <span class="section-index">02</span>
       <h2>AI 舆情指数</h2>
@@ -195,7 +203,8 @@
         </div>
       </div>
     </div>
-  </section>
+    </section>
+  </details>
 
   <!-- ==================== 板块三：板块资金流向 ==================== -->
   <section class="block" id="flow">
@@ -211,16 +220,16 @@
       <div class="panel">
         <div class="panel-head">
           <h3>AI 相关概念板块 · 主力净流入</h3>
-          <span class="hint">单位：亿元 · <a class="src-link" data-src="0" target="_blank" rel="noopener">原始来源 ↗</a></span>
-        </div>
-        <div class="chart-body"><div id="chart-concept" class="chart"></div></div>
+        <span class="hint">单位：亿元 · <a class="src-link" data-src="5" target="_blank" rel="noopener">原始来源 ↗</a></span>
+      </div>
+      <div class="chart-body"><div id="chart-concept" class="chart"></div></div>
       </div>
       <div class="panel">
         <div class="panel-head">
           <h3>申万一级行业 · 主力净流入</h3>
-          <span class="hint">单位：亿元 · <a class="src-link" data-src="0" target="_blank" rel="noopener">原始来源 ↗</a></span>
-        </div>
-        <div class="chart-body"><div id="chart-industry" class="chart"></div></div>
+        <span class="hint">单位：亿元 · <a class="src-link" data-src="3" target="_blank" rel="noopener">原始来源 ↗</a></span>
+      </div>
+      <div class="chart-body"><div id="chart-industry" class="chart"></div></div>
       </div>
     </div>
 
@@ -235,7 +244,7 @@
       <div class="panel">
         <div class="panel-head">
           <h3>AI 概念板块内 · 个股主力净流入 TOP</h3>
-          <span class="hint">点击表头可排序 · <a class="src-link" data-src="3" target="_blank" rel="noopener">明细来源 ↗</a></span>
+          <span class="hint">点击表头可排序 · <a class="src-link" data-src="4" target="_blank" rel="noopener">明细来源 ↗</a></span>
         </div>
         <div class="table-wrap">
           <table>
@@ -256,8 +265,10 @@
     <div class="points" id="points"></div>
   </section>
 
-  <!-- ==================== 每日点评 ==================== -->
-  <section class="block" id="comment">
+  <!-- ==================== 补充：每日点评 ==================== -->
+  <details class="fold">
+    <summary>补充：每日点评</summary>
+    <section class="block" id="comment">
     <div class="section-head">
       <span class="section-index">04</span>
       <h2>每日点评</h2>
@@ -270,10 +281,13 @@
       <p id="analysis-text"></p>
       <div class="c-meta" id="analysis-meta"></div>
     </div>
-  </section>
+    </section>
+  </details>
 
   <!-- ==================== 数据来源与核验 ==================== -->
-  <section class="block" id="sources">
+  <details class="fold" id="sources">
+    <summary>数据来源与核验</summary>
+    <section class="block">
     <div class="section-head">
       <span class="section-index">05</span>
       <h2>数据来源与核验</h2>
@@ -285,7 +299,8 @@
 
     <div class="notice" id="sources-note"></div>
     <div class="source-grid" id="source-grid"></div>
-  </section>
+    </section>
+  </details>
 </main>
 
 <!-- ==================== 页脚 ==================== -->
@@ -299,10 +314,9 @@
       <div class="footer-col">
         <h4>栏目</h4>
         <ul>
-          <li><a href="#news">AI 新闻</a></li>
-          <li><a href="#sentiment">AI 舆情指数</a></li>
-          <li><a href="#flow">板块资金流向</a></li>
-          <li><a href="#comment">每日点评</a></li>
+          <li><a href="#brief">核心结论</a></li>
+          <li><a href="#news">相关新闻</a></li>
+          <li><a href="#flow">资金流向</a></li>
           <li><a href="#sources">数据来源与核验</a></li>
         </ul>
       </div>

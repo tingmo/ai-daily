@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>A股行情+机器人板块收盘简报 2026-12-21</title>
+<title>A股行情+机器人板块收盘简报 2026-12-22</title>
 <script id="echarts-lib">
 
 
@@ -61,288 +61,292 @@ var Fr={},Gr={};var Wr,Hr=function(){function t(t,e,n){var i=this;this._sleepAft
 <style>
 :root{--ink:#14243d;--sub:#475569;--muted:#64748b;--line:#e2e8f0;--bg:#f5f7fa;--card:#ffffff;--red:#c62828;--green:#1b7f4b;--blue:#1e5b96;--amber:#b7791f}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.7}
-.wrap{max-width:1180px;margin:0 auto;padding:34px 38px 60px}
-header{border-bottom:3px solid var(--ink);padding-bottom:18px;margin-bottom:24px}
-.eyebrow{font-size:12px;letter-spacing:.18em;color:var(--blue);font-weight:700}
-h1{font-size:31px;line-height:1.25;margin:8px 0 6px;letter-spacing:-.5px}
-h2{font-size:21px;margin:0 0 12px;padding-left:11px;border-left:4px solid var(--blue)}
-h3{font-size:16px;margin:18px 0 8px;color:var(--ink)}
-.meta{font-size:13px;color:var(--muted)}
-.tldr{background:#fff;border:1px solid var(--line);border-left:5px solid var(--blue);padding:18px 22px;margin-bottom:22px;border-radius:4px}
-.tldr p{margin:6px 0}
-.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0 4px}
-.kpi{background:#f8fafc;border:1px solid var(--line);border-radius:4px;padding:12px 14px}
-.kpi .l{font-size:12px;color:var(--muted)}
-.kpi .v{font-size:21px;font-weight:750;margin-top:2px}
-section{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:20px 22px;margin-bottom:20px}
-table{width:100%;border-collapse:collapse;font-size:14px;margin:10px 0 6px}
-th{background:#eef3f8;color:#1e3a5f;text-align:left;padding:9px 10px;border:1px solid var(--line);font-weight:650;white-space:nowrap}
-td{padding:9px 10px;border:1px solid var(--line);vertical-align:top}
-tbody tr:nth-child(even){background:#fafbfd}
-.up{color:var(--red);font-weight:700}.down{color:var(--green);font-weight:700}.flat{color:var(--muted)}
-.chart{width:100%;height:340px;margin:12px 0 2px}
-.cap{font-size:12px;color:var(--muted);margin:2px 0 14px}
-.src{display:block;font-size:11px;color:var(--muted);margin-top:5px;line-height:1.6}
-.tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:10px;background:#edf2f7;color:#475569;margin-right:5px}
-.tag.r{background:#fdecec;color:var(--red)}.tag.g{background:#e8f5ee;color:var(--green)}.tag.b{background:#e8f0f8;color:var(--blue)}
-ul,ol{margin:8px 0 8px 20px;padding:0}li{margin:6px 0}
-.callout{background:#f8fafc;border:1px solid var(--line);border-left:3px solid var(--amber);padding:12px 16px;margin:12px 0}
-.judge{background:#f2f7fc;border:1px solid #cddfef;padding:14px 18px;border-radius:4px;margin-top:14px}
-.foot{font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;margin-top:22px}
-@media(max-width:800px){.wrap{padding:18px}.kpis{grid-template-columns:repeat(2,1fr)}h1{font-size:25px}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif;font-size:14px;line-height:1.65}
+.wrap{max-width:1180px;margin:0 auto;padding:24px 26px 40px}
+header{background:linear-gradient(135deg,#1e3a5f 0%,#2c5282 100%);color:#fff;border-radius:12px;padding:26px 30px;margin-bottom:18px}
+header h1{margin:0 0 6px;font-size:27px;letter-spacing:.5px}
+header .meta{font-size:12.5px;opacity:.88}
+header .tag{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.25);border-radius:4px;padding:1px 8px;margin-right:8px}
+.tldr{background:#fff;border:1px solid var(--line);border-left:5px solid var(--blue);border-radius:10px;padding:18px 22px;margin-bottom:18px;box-shadow:0 1px 3px rgba(15,23,42,.04)}
+.tldr h2{margin:0 0 10px;font-size:17px;color:var(--blue)}
+.tldr p{margin:6px 0;font-size:14px}
+.tldr strong{color:var(--ink)}
+.up{color:var(--red);font-weight:600}
+.down{color:var(--green);font-weight:600}
+.flat{color:var(--muted);font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-bottom:18px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:9px;padding:12px 14px;box-shadow:0 1px 2px rgba(15,23,42,.03)}
+.kpi .lab{font-size:11.5px;color:var(--muted);margin-bottom:4px}
+.kpi .val{font-size:21px;font-weight:700;line-height:1.2}
+.kpi .chg{font-size:12px;margin-top:3px}
+section{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 22px;margin-bottom:16px;box-shadow:0 1px 3px rgba(15,23,42,.04)}
+h2.sec{margin:0 0 4px;font-size:18px;color:var(--ink);border-bottom:2px solid #e8eef5;padding-bottom:8px}
+.src{font-size:11.5px;color:var(--muted);margin:6px 0 12px}
+.chart{width:100%;height:340px}
+.chart-sm{width:100%;height:300px}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:10px 0}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:right}
+th{background:#f1f5f9;color:var(--sub);font-weight:600;text-align:center}
+td:first-child,th:first-child{text-align:left}
+tr:nth-child(even) td{background:#fafcff}
+.note{background:#f8fafc;border:1px dashed #cbd5e1;border-radius:7px;padding:10px 14px;font-size:12.5px;color:var(--sub);margin-top:10px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.box{background:#f8fafc;border:1px solid var(--line);border-radius:8px;padding:12px 15px}
+.box h3{margin:0 0 8px;font-size:14px;color:var(--blue)}
+ul{margin:6px 0;padding-left:20px}
+li{margin:5px 0}
+.foot{font-size:11.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;margin-top:8px}
+.disc{background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:14px 18px;font-size:12.5px;color:#78350f;line-height:1.7}
+.badge{display:inline-block;font-size:11px;padding:1px 7px;border-radius:4px;background:#eef2f7;color:var(--sub);margin-left:6px}
 </style>
-</head>
-<body>
 <div class="wrap">
 <header>
-  <div class="eyebrow">AI DAILY · 收盘复盘</div>
-  <h1>A股行情 + 机器人板块收盘简报</h1>
-  <div class="meta">2026-12-21（周一）｜数据截至当日收盘｜A股惯例：红涨绿跌｜交易日</div>
+  <h1>A股行情 + 机器人板块 · 收盘简报</h1>
+  <div class="meta"><span class="tag">2026-12-22 周二 收盘</span><span class="tag">红涨绿跌</span>数据截至 2026-12-22 15:00 收盘（估值截至 2026-12-21 官方披露）· 来源见各区块标注</div>
 </header>
 
 <div class="tldr">
-  <h2>核心结论</h2>
-  <p><b>放量普涨、成长占优，但科创50与权重逆势收绿。</b>上证+0.12%收3624.26、深成指+1.03%收10833.03、创业板指+1.15%收2365.32、科创50 -1.04%收1329.98；沪深300 -0.08%、中证1000 +2.10%。沪深两市成交13599亿元、较前一交易日13466亿元放量133亿元；沪深京三市约1.37万亿、放量121亿元。Wind口径全市场4713涨/775跌/92平，21财经沪深口径4389涨/744跌、涨停92/跌停18，广度显著改善。<span class="src">来源：neodata/westock-data 指数快照（2026-12-21 16:14）、上交所行情（16:29）、21财经/上证报/新华财经收评（2026-12-21）。</span></p>
-  <p><b>机器人是当日普涨中的主线之一：指数放量反弹、资金单日大幅回流，但中期累计仍为净流出。</b>人形机器人02GN2238 +3.25%、机器人概念+2.78%、中证机器人H30590 +3.43%创阶段新高；人形机器人主力单日+81.59亿元（另一题材口径+56.49亿元），但近20日仍-44.53亿元。四只核心标的全红，弹性与资金质量均偏执行器环节（绿的+6.14%、雷赛+5.40%），整机宇树仅+0.45%且主力小幅流出。</p>
-  <div class="kpis">
-    <div class="kpi"><div class="l">上证指数</div><div class="v up">3624.26 <small>+0.12%</small></div></div>
-    <div class="kpi"><div class="l">创业板指</div><div class="v up">2365.32 <small>+1.15%</small></div></div>
-    <div class="kpi"><div class="l">人形机器人 02GN2238</div><div class="v up">1592.23 <small>+3.25%</small></div></div>
-    <div class="kpi"><div class="l">H30590</div><div class="v up">1702.57 <small>+3.43%</small></div></div>
-  </div>
-  <span class="src">来源：neodata、westock-data、上交所（2026-12-21收盘）。红涨绿跌。</span>
+  <h2>核心判断｜放量普跌、成长重挫，机器人冲高回落但相对抗跌</h2>
+  <p><strong>大盘：</strong>沪指 <span class="down">-0.58%</span> 险守3600点，创业板 <span class="down">-3.40%</span>、科创50 <span class="down">-3.73%</span> 创月内新低；沪深成交 14340.14亿放量741.26亿，涨1081/跌4404、上涨占比仅19%，CPO/半导体/通信设备领跌，食品饮料/银行/煤炭逆势护盘。<span class="src" style="display:inline">（westock-data / 上交所官网 / 贝壳财经，2026-12-22收盘）</span></p>
+  <p><strong>机器人：</strong>受 GPT-Ada、九部门标准指南与苏州具身峰会催化，盘中冲高后午后随大盘回落，H30590 <span class="down">-0.59%</span> 收1692.55，明显强于双创；人形机器人概念 <span class="down">-1.23%</span>、主力 <span class="down">-88.62亿</span>，机器人概念主力 <span class="down">-164.50亿</span>（但Wind人形口径为 <span class="up">+54亿+</span>，存在分歧）。小票涨停梯队完整，T链核心冲高回落，权重滞涨。</p>
+  <p><strong>判断：</strong>属于大盘风险释放中的<strong>主题韧性</strong>，既非趋势反转、亦非逻辑证伪。估值 PE-TTM 50.95× 处近5年56.4%/近10年71.67%中位偏上，20日主力仍 <span class="down">-288.05亿</span>，Optimus 规模量产兑现在2027Q4。短期低PE零部件（雷赛50.66×）与资金承接的绿的谐波相对占优，不追高20cm小票与PE 500×整机。</p>
+</div>
+
+<div class="kpis">
+  <div class="kpi"><div class="lab">上证指数</div><div class="val down">3603.06</div><div class="chg down">-0.58% (-21.20)</div></div>
+  <div class="kpi"><div class="lab">深证成指</div><div class="val down">10621.37</div><div class="chg down">-1.95% (-211.66)</div></div>
+  <div class="kpi"><div class="lab">创业板指</div><div class="val down">2284.84</div><div class="chg down">-3.40% (-80.48)</div></div>
+  <div class="kpi"><div class="lab">科创50</div><div class="val down">1280.35</div><div class="chg down">-3.73% (-49.63)</div></div>
+  <div class="kpi"><div class="lab">沪深两市成交</div><div class="val">14340亿</div><div class="chg up">放量 +741.26亿</div></div>
+  <div class="kpi"><div class="lab">中证机器人 H30590</div><div class="val down">1692.55</div><div class="chg down">-0.59% (-10.02)</div></div>
 </div>
 
 <section>
-  <h2>一、A股收盘概览</h2>
+  <h2 class="sec">一、大盘收盘与 breadth｜权重护盘、广度极弱</h2>
+  <div class="src">来源：westock-data 结构化行情/涨跌分布、上交所官网「重点指数及样本表现」、贝壳财经/博时市场点评/财联社，均为 2026-12-22 收盘。</div>
   <table>
-    <thead><tr><th>指数</th><th>收盘</th><th>涨跌幅</th><th>成交/备注</th></tr></thead>
-    <tbody>
-      <tr><td>上证指数 000001.SH</td><td>3624.26</td><td class="up">+0.12%</td><td>成交6164.21亿元；开3613.73/高3635.61/低3613.73，振幅0.60%，量比0.95</td></tr>
-      <tr><td>深证成指 399001.SZ</td><td>10833.03</td><td class="up">+1.03%</td><td>成交7434.66亿元；开10740.12/高10880.44/低10740.12，振幅1.31%，量比1.05</td></tr>
-      <tr><td>创业板指 399006.SZ</td><td>2365.32</td><td class="up">+1.15%</td><td>成交3426.70亿元；开2343.98/高2383.01/低2343.66，振幅1.68%，量比1.15</td></tr>
-      <tr><td>科创50 000688.SH</td><td>1329.98</td><td class="down">-1.04%</td><td>成交794.36亿元；开1340.52/高1348.73/低1329.88，收近全天最低</td></tr>
-      <tr><td>沪深300 000300.SH</td><td>3987.46</td><td class="down">-0.08%</td><td>成交3401.88亿元；权重/红利休整</td></tr>
-      <tr><td>中证1000 000852.SH</td><td>6259.00</td><td class="up">+2.10%</td><td>中小盘显著强于权重，量比1.09</td></tr>
-    </tbody>
+    <tr><th>指数</th><th>收盘</th><th>涨跌额</th><th>涨跌幅</th><th>最高/最低</th><th>成交额</th></tr>
+    <tr><td>上证指数 000001</td><td>3603.06</td><td class="down">-21.20</td><td class="down">-0.58%</td><td>3627.82 / 3595.26</td><td>6441.87亿（上交所6448.83亿）</td></tr>
+    <tr><td>深证成指 399001</td><td>10621.37</td><td class="down">-211.66</td><td class="down">-1.95%</td><td>10871.72 / 10620.22</td><td>7898.26亿</td></tr>
+    <tr><td>创业板指 399006</td><td>2284.84</td><td class="down">-80.48</td><td class="down">-3.40%</td><td>2380.04 / 2284.84（全天最低）</td><td>3635.49亿</td></tr>
+    <tr><td>科创50 000688</td><td>1280.35</td><td class="down">-49.63</td><td class="down">-3.73%</td><td>1334.82 / 1277.25（月内新低）</td><td>876.03亿（上交所876.61亿）</td></tr>
+    <tr><td>沪深300 000300</td><td>3956.55</td><td class="down">-30.91</td><td class="down">-0.78%</td><td>—</td><td>—</td></tr>
+    <tr><td>北证50 / 科创100</td><td>—</td><td>—</td><td class="down">-3.01% / -3.66%</td><td>科创综指收1477.87</td><td>—</td></tr>
   </table>
-  <span class="src">来源：neodata/westock-data 指数行情（2026-12-21 16:14快照）、上海证券交易所行情走势（16:29:04）、21财经/新华财经收评（2026-12-21）。指数成交额为样本合计口径。</span>
-  <div id="c1" class="chart"></div>
-  <div class="cap">图1｜主要指数当日涨跌幅（%）。红涨绿跌。来源：neodata/westock-data，2026-12-21收盘。</div>
-
-  <h3>市场广度、资金与结构</h3>
-  <table>
-    <thead><tr><th>指标</th><th>数值</th><th>口径/说明</th></tr></thead>
-    <tbody>
-      <tr><td>两市成交</td><td>13599亿元（沪6164.21＋深7434.66）</td><td>较前一交易日13466亿元放量约133亿元；沪深京三市13685亿元、放量121亿元（上证报）；21财经口径1.36万亿</td></tr>
-      <tr><td>上涨 / 下跌 / 平盘</td><td><span class="up">4713</span> / <span class="down">775</span> / 92</td><td>Wind：两市及北交所，上涨占比约84%；21财经沪深两市口径4389涨/744跌，范围不同均列示</td></tr>
-      <tr><td>涨停 / 跌停</td><td><span class="up">92</span> / <span class="down">18</span></td><td>21财经收盘统计；大智慧VIP口径涨幅≥9%共177只、跌幅≥9%共23只，与涨停池口径不同不可合并</td></tr>
-      <tr><td>领涨方向</td><td class="up">AI安全、软件开发、IT服务、广告营销、医疗服务、国防军工、机器人</td><td>网络安全多股20cm涨停；中国长城主力净流入13.56亿元居首；软件开发板块主力+51.60亿元</td></tr>
-      <tr><td>领跌方向</td><td class="down">贵金属、国有大行、城商行、白酒、公用事业、煤炭</td><td>赤峰黄金跌超7%；银行股普遍回落；半导体权重休整</td></tr>
-      <tr><td>个股成交</td><td>中际旭创100.79亿元居首</td><td>新易盛89.50亿、长鑫科技78.60亿、电科网安65.89亿（21财经）</td></tr>
-    </tbody>
-  </table>
-  <span class="src">来源：21财经、上海证券报·中国证券网、新华财经、东方财富（均为2026-12-21收评/资金统计）、Wind转引。广度与涨停统计口径分歧已标注，不合并。</span>
-  <div id="c2" class="chart"></div>
-  <div class="cap">图2｜市场广度：上涨/下跌/涨停/跌停家数（只）。Wind全市场口径（涨跌）＋21财经涨停池口径，2026-12-21收盘。</div>
-  <div class="callout"><b>解读：</b>上涨家数超4700只、占比约84%，为近期最好水平；但权重指数（沪深300 -0.08%）与科创50（-1.04%）收绿，说明这是中小盘与主题驱动普涨，而非权重共振。成交仅温和放量133亿元、距2万亿仍远，资金主线集中在AI安全/软件与机器人，属于存量博弈下的高低切换与主线轮动。</div>
+  <div id="c1" class="chart-sm"></div>
+  <div class="cols" style="margin-top:12px">
+    <div class="box">
+      <h3>市场广度（沪深A股，westock changedist）</h3>
+      <ul>
+        <li>上涨 <span class="up">1081</span> / 下跌 <span class="down">4404</span> / 平盘 98 / 停牌 8；<strong>上涨占比 19%</strong>（情绪"低"，近一年37%交易日处该热度）</li>
+        <li>涨停 <span class="up">36</span> / 跌停 <span class="down">29</span>；财联社口径31涨停、28炸板、封板率53%，粤宏远A 4连板为最高</li>
+        <li>口径分歧：贝壳财经沪深口径 1047涨/4078跌、32涨停/22跌停；Wind全市场4404跌；此处以结构化分布为准</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>资金与结构</h3>
+      <ul>
+        <li>沪深两市 <strong>14340.14亿</strong>，较上日放量 741.26亿；Wind含北交所口径 14433.16亿</li>
+        <li>全市场主力净流出 <span class="down">396.62亿</span>（数据宝）；创业板 -191.36亿、沪深300成份 -238.20亿</li>
+        <li>Wind行业：银行 <span class="up">+近44亿</span>、汽车 +24亿、食品饮料 +17亿；电子 <span class="down">-逾206亿</span>、通信 -96亿、计算机 -56亿</li>
+        <li>两融余额 22315.53亿（前一交易日，环比上升）</li>
+      </ul>
+    </div>
+  </div>
+  <div id="c2" class="chart-sm" style="margin-top:12px"></div>
+  <div class="note">板块结构（申万，2026-12-22）：领涨 = 食品饮料 <span class="up">+1.59%</span>、银行 +1.44%、煤炭 +0.92%；申万二级房地产服务 +2.51%、休闲食品 +2.47%、白酒 +2.01%（19只16涨）。领跌 = 通信 <span class="down">-6.35%</span>、电子 -4.22%、综合 -2.17%；通信设备 -7.54%（86只仅1涨）、元件 -7.06%（61只仅1涨）、半导体 -4.25%（183只仅11涨），CPO/光模块与新易盛跌超10%、深南电路跌停为重灾区。<span class="src" style="display:inline">（博时市场点评引Wind / 贝壳财经）</span></div>
 </section>
 
 <section>
-  <h2>二、机器人板块当日表现</h2>
+  <h2 class="sec">二、机器人板块｜盘中冲高回落，小票强、T链弱</h2>
+  <div class="src">来源：westock-data 聚源产业概念行情与资金、neodata H30590 行情、证券时报/数据宝/中国经营报/财联社，均为 2026-12-22 收盘。</div>
   <table>
-    <thead><tr><th>板块/指数</th><th>收盘</th><th>涨跌幅</th><th>成交/量能</th><th>主力净额</th></tr></thead>
-    <tbody>
-      <tr><td>人形机器人 02GN2238.PT</td><td>1592.23</td><td class="up">+3.25%</td><td>样本成交2252.49亿元；换手2.79%，量比1.04，高1601.09/低1546.77</td><td class="up">+81.59亿元<span class="src">交易所题材榜口径+56.49亿元；东方财富核心股口径+13.67亿元，成分与阈值不同</span></td></tr>
-      <tr><td>机器人概念 02003640.PT</td><td>5601.06</td><td class="up">+2.78%</td><td>样本成交约1.34万亿元（1237只成分）</td><td class="up">+135.57亿元<span class="src">交易所题材榜口径+78.55亿元，排名第7</span></td></tr>
-      <tr><td>机器人执行器 02GN2249.PT</td><td>1902.23</td><td class="up">+3.48%</td><td>—</td><td class="up">+6.86亿元</td></tr>
-      <tr><td>中证机器人 H30590.CS</td><td>1702.57</td><td class="up">+3.43%</td><td>成交428.14亿元；量比1.12，振幅4.26%，高1721.15/低1650.98</td><td>—</td></tr>
-    </tbody>
+    <tr><th>板块 / 指数</th><th>收盘</th><th>涨跌幅</th><th>成交额</th><th>当日主力净额</th><th>5/10/20日主力（亿）</th></tr>
+    <tr><td>人形机器人 02GN2238</td><td>1572.72</td><td class="down">-1.23%</td><td>2453.66亿</td><td class="down">-88.62亿</td><td>—</td></tr>
+    <tr><td>机器人概念 02003640</td><td>5517.68</td><td class="down">-1.49%</td><td>4305.77亿</td><td class="down">-164.50亿</td><td><span class="up">+18.75 / +16.95</span> / <span class="down">-288.05</span></td></tr>
+    <tr><td>中证机器人 H30590</td><td>1692.55</td><td class="down">-0.59%</td><td>459.13亿</td><td>—</td><td>振幅2.43% / 量比1.04</td></tr>
+    <tr><td>国证机器人产业指数</td><td>—</td><td class="up">+0.20%</td><td>—</td><td>—</td><td>盘中一度+2.53%（ETF稿）</td></tr>
   </table>
-  <span class="src">来源：neodata/westock-data 板块资金与行情（2026-12-21收盘）、网易/搜狐转引交易所题材资金榜（2026-12-21，需核实原文）。板块成交额为样本股合计，不等同全市场；不同数据商成分与阈值不同，主力口径不可合并。</span>
   <div id="c3" class="chart"></div>
-  <div class="cap">图3｜机器人相关板块/指数当日涨跌幅（%）。来源：neodata、westock-data，2026-12-21收盘。</div>
-  <p><b>内部结构：</b>20cm涨停三未信安（688489.SH）、拓尔思（300229.SZ）、德尔股份（300473.SZ）；慈星股份（300307.SZ）+19.95%；浙江荣泰（603119.SH）、福莱新材（605488.SH）、鹿山新材（603051.SH，3天2板）10cm涨停；蓝思科技（300433.SZ）+11.37%、中控技术（688777.SH）+11.34%、双环传动（002472.SZ）+6.34%。板块ETF同步走强：机器人ETF华夏（562500.SH）+3.76%、成交11.25亿元。<span class="src">来源：21财经、每经、新浪财经/界面新闻转引（2026-12-21收评），媒体转引需核实原文。</span></p>
-  <div id="c4" class="chart"></div>
-  <div class="cap">图4｜机器人板块主力资金多周期净额（亿元）。来源：westock-data，截至2026-12-21收盘；人形机器人与机器人概念为不同成分口径，不可直接相加。</div>
-  <div class="callout"><b>资金节奏：</b>人形机器人12-18单日-129.09亿元后，12-21回流+81.59亿元，近5日+21.01亿元、近10日+13.32亿元小幅转正，但近20日仍-44.53亿元；机器人概念口径当日+135.57亿元，但近5/10/20日分别-77.84/-231.61/-311.34亿元。两组数据共同指向：资金回补发生在本周，但12月初的大额流出尚未收复，属高波动博弈而非趋势性持续流入。</div>
-</section>
-
-<section>
-  <h2>三、核心标的复盘</h2>
-  <table>
-    <thead><tr><th>标的</th><th>收盘(元)</th><th>涨跌幅</th><th>换手/成交</th><th>当日主力</th><th>PE-TTM</th><th>5日涨跌幅</th></tr></thead>
-    <tbody>
-      <tr><td>宇树科技-W 688836.SH</td><td>717.00</td><td class="up">+0.45%</td><td>8.90% / 19.19亿元</td><td class="down">-0.04亿</td><td>517.36×</td><td class="down">-1.28%</td></tr>
-      <tr><td>绿的谐波 688017.SH</td><td>305.83</td><td class="up">+6.14%</td><td>4.84% / 26.81亿元</td><td class="up">+1.06亿</td><td>366.98×</td><td class="up">+6.25%</td></tr>
-      <tr><td>雷赛智能 002979.SZ</td><td>58.37</td><td class="up">+5.40%</td><td>9.33% / 12.17亿元</td><td class="up">+1.31亿</td><td>50.63×</td><td class="up">+13.74%</td></tr>
-      <tr><td>埃斯顿 002747.SZ</td><td>28.72</td><td class="up">+4.86%</td><td>7.01% / 15.68亿元</td><td class="up">+0.39亿</td><td>134.00×</td><td class="up">+4.13%</td></tr>
-    </tbody>
-  </table>
-  <span class="src">来源：neodata/westock-data 行情与资金（2026-12-21 16:14收盘快照）、东方财富个股行情（2026-12-21 15:34）。绿的谐波主力另有一手区间1.06~1.28亿元（不同数据商口径），已标注不合并；埃斯顿H股（02715.HK）收13.29港元、+5.14%（neodata，2026-12-21）。</span>
-  <div id="c5" class="chart"></div>
-  <div class="cap">图5｜核心标的当日涨跌幅（%）与主力净额（亿元）。来源：neodata/westock-data，2026-12-21收盘。</div>
-  <div id="c6" class="chart"></div>
-  <div class="cap">图6｜核心标的当日资金分档净额（亿元）。来源：neodata/westock-data fund flow，2026-12-21；红=净流入、绿=净流出。</div>
-  <p><b>量化排序（依据当日涨跌幅、主力净额与分档结构）：</b>弹性＝绿的谐波+6.14% ＞ 雷赛智能+5.40% ＞ 埃斯顿+4.86% ＞ 宇树科技+0.45%。资金质量＝雷赛智能（超大单+0.87亿、大单+0.44亿双正，主力+1.31亿最高，PE 50.63×最低）＞ 绿的谐波（超大单+1.29亿主导，但大单-0.24亿、中单-0.97亿，5/10日主力+1.74/+4.00亿元）＞ 埃斯顿（超大单+0.59亿但大单-0.20亿、中单-0.64亿）＞ 宇树科技（主力-0.04亿，量比0.75，换手8.90%，PE 517.36×、YTD+375.46%最拥挤）。<span class="src">来源：neodata/westock-data（2026-12-21）；多日个股资金为东方财富口径转引，需核实原文。</span></p>
-  <div class="callout"><b>解读：</b>普涨日中整机龙头明显滞涨，资金选择的是执行器/减速器/运控环节：绿的谐波、雷赛智能放量领涨且主力净流入居前；宇树虽收红但主力小幅流出、量能不足，PE仍超500倍。这一结构说明当前定价更偏"量产受益确定性"而非整机叙事。</div>
-</section>
-
-<section>
-  <h2>四、H30590 估值：PE-TTM 与分位</h2>
-  <table>
-    <thead><tr><th>指标</th><th>数值</th><th>分位/说明</th></tr></thead>
-    <tbody>
-      <tr><td>PE-TTM（官方估值日12-18，整体法含亏损）</td><td>49.38×</td><td><b>近5年分位50.83%</b>，位于中位数附近；剔负口径41.73×（63只成分中16只亏损）</td></tr>
-      <tr><td>PE-TTM 近10年分位（剔负口径）</td><td>67.27%</td><td>10年区间23.09×~62.16×，长期看偏高但未到极值</td></tr>
-      <tr><td>PE-TTM 近2年分位（基金材料）</td><td>49.38×</td><td>每经12-21盘中口径15.05%；12-18媒体口径50.48×/17.53%，与官方49.38×存在数值分歧，均列示不合并</td></tr>
-      <tr><td>PE-TTM（12-21静态折算）</td><td>≈51.07×</td><td>按官方49.38××(1+3.43%)推算，非官方发布；分位不折算</td></tr>
-      <tr><td>PB(LF) / PE(LYR) / PS(TTM) / PEG</td><td>3.99× / 52.29× / 3.75× / 7.18</td><td>官方12-18；PB近5年分位49.92%、近10年63.98%</td></tr>
-      <tr><td>股息率(TTM) / 风险溢价</td><td>0.84% / 0.52%</td><td>官方2026-12-18</td></tr>
-    </tbody>
-  </table>
-  <span class="src">来源：neodata 历史估值快照（估值日2026-12-18，最新可得官方口径）、每日经济新闻/基金材料（2026-12-21盘中转引，需核实原文）。⚠️ 近2年/5年/10年窗口与整体法/剔负口径不可混用；静态折算为计算值非官方发布。</span>
-  <div id="c7" class="chart"></div>
-  <div class="cap">图7｜H30590 PE-TTM 在不同观察窗口的历史分位（%）。近5年/10年为官方12-18，近2年为基金材料12-21盘中；窗口不同不可直接比较。来源：neodata、每日经济新闻。</div>
-  <div class="callout"><b>估值含义：</b>49.38×对应近5年50.83%分位（中性）、近10年67.27%分位（偏高）；近2年15.05%分位只反映2023–2025年主题炒作期PE更高，不能据此论证"便宜"。按12-21涨幅静态折算后约51.07×，回到5年中位上方。PEG 7.18说明价格已隐含较高盈利增速预期，后续上涨需要订单转收入与盈利上修接力。</div>
-</section>
-
-<section>
-  <h2>五、催化、折扣与判断</h2>
-  <h3>正向催化</h3>
-  <ul>
-    <li><b>政策与标准：</b>12-18工信部等九部门联合印发《国家人形机器人产业标准体系建设指南（2026版）》，到2028年建成标准体系、完成至少100项关键标准、宣贯推广单位超200家，首次覆盖"大脑"到"灵巧手"、芯片到伦理治理全链条；12-20湖北省委经济工作会议提出前瞻布局具身智能；商务部/海关总署2026年第63号公告12-29起对特定足式/轮足机器人及一体化关节、软件技术实施出口许可（许可管理，非禁止出口）。<span class="src">来源：工信微报、政府官网、商务部/海关总署公告（一手，2026-12-18/20/11-30）。</span></li>
-    <li><b>产业事件：</b>第五届中国机器人产业大会暨2026深圳湾具身智能生态大会12-21至22日举行，产业链订单与技术路线集中亮相；北京人形机器人创新中心12-20发布量产级轮式人形"天轶3.0"，并推出五年30亿元生态资源的"共生计划"。<span class="src">来源：每日经济新闻、21经济网转引（2026-12-20/21）。</span></li>
-    <li><b>特斯拉Optimus：</b>12-03股东大会锚定2027Q4规模量产、2027年底外供、弗里蒙特产线设计年产100万台、得州二线远期1000万台、长期约80%收入；12月周产约1000台、第三至四周冲刺2000–2500台（压力测试性质，自动化率40%–50%），截至11月底累计超1万台全部内用、对外交付0台，Beta版约2027年4月取决于AI5进度。供应链侧：特斯拉团队已在宁波/杭州/上海对拓普集团（601689.SH）、三花智控（002050.SZ）、均胜电子（600699.SH）审厂（审厂前已持订单）；浙江荣泰9月收到量产单、五洲新春（603667.SH）滚柱丝杠11月实际供货；日特累计239亿日元绕线机订单（交货北美、2027-04后确认收入）、韩国PIM获量产准入2027-01起交付。<span class="src">来源：澎湃新闻/阿斯达克、快科技、券商研报转引（2026-12-14~21），媒体与研报数据需核实原文。</span></li>
-    <li><b>模型端：</b>英伟达GEAR团队12-18发布人形基础模型SuperSONIC（单一视觉策略完成导航/上下楼梯/取放/开门，宇树G1真机测试导航97%、上下楼梯97.2%、桌面抓取94%、开门78%，计划开源）；OpenAI 12-17发布GPT-Live-1.2（原生全双工视频）；Physical Intelligence 12-16发布π*（任务跨度39秒→近7分钟）。<span class="src">来源：界面新闻/新浪财经、券商观点转引（2026-12-21）；SuperSONIC测试数据为厂商自报实验室结果，未经独立验证。</span></li>
-  </ul>
-  <h3>折扣与风险</h3>
-  <ul>
-    <li><b>产量≠销量≠收入：</b>Optimus对外交付仍为0台，规模生产在2027Q4，V3已延期8个月，马斯克称"规模化制造难度至少是设计的10倍"；传机器人演示视频延期至1月下旬（未证实，媒体转引需核实原文）。</li>
-    <li><b>资金未形成趋势：</b>人形机器人近20日主力仍-44.53亿元，机器人概念近20日-311.34亿元；12-18单日大额流出后被12-21单日回流抹平，连续性尚未验证。</li>
-    <li><b>估值与拥挤：</b>H30590静态折算约51.07×、近10年分位67.27%、PEG 7.18；宇树PE 517.36×、YTD+375.46%，整机龙头当日滞涨且主力流出，高位筹码消化仍在进行。</li>
-    <li><b>供应链地缘约束：</b>12-29出口许可细则待落地；Optimus量产依赖中国供应链，但地缘政治持续抬高合规成本。</li>
-  </ul>
-  <div class="judge">
-    <b>综合判断：</b>12-21是"政策+模型+产业大会"三重催化下的放量反弹，而非趋势反转确认。上涨家数超4700只说明机器人是在普涨环境中被资金选中，而非孤立抱团；但成交仅温和放量133亿元、人形机器人20日主力仍-44.53亿元、H30590静态估值回到5年中位上方，均指向短期修复而非新一轮主升。结构上，资金明显偏向执行器/减速器/运控（绿的、雷赛资金与弹性占优），整机宇树滞涨、高PE拥挤未解——量产受益确定性比整机叙事更被定价。短期不追20cm小票与高PE整机，绿的/雷赛相对占优；既不因单日大涨判趋势反转，也不因12-18回调否定产业方向。<br>
-    <b>验证清单：</b>① 成交能否回升至2万亿、上涨家数维持3000只以上；② 人形机器人主力能否连续3日净流入且20日转正、机器人概念5/10日流出收窄；③ 12-29出口许可实际审批节奏；④ Optimus 12月周产2000–2500台是否达成、良率与非预设真机演示；⑤ 审厂与订单能否转为确认收入（三花/拓普/浙江荣泰/五洲新春）；⑥ H30590盈利预期上修能否消化约51倍PE。
+  <div class="cols" style="margin-top:12px">
+    <div class="box">
+      <h3>盘面结构：涨停梯队完整 vs 权重兑现</h3>
+      <ul>
+        <li>逆势涨停/大涨：铭利达 <span class="up">20cm涨停</span>、瑞晟智能 +14.51%、ST新元 +13.68%、丰立智能 +11.34%；秦川机床、圣龙股份、广东鸿图、奇精机械、力鼎光电涨停</li>
+        <li>个股资金：襄阳轴承、锋龙股份主力净流入均超4亿（分别+6.65%/+7.38%）；兆威机电获逾8亿净流入</li>
+        <li>T链核心冲高回落：五洲新春、浙江荣泰、鸣志电器日内悉数回落，上档兑现压力重；机器人概念276涨/953跌（同花顺）</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>资金口径分歧（必须区分）</h3>
+      <ul>
+        <li>聚源/westock：人形机器人 <span class="down">-88.62亿</span>、机器人概念 <span class="down">-164.50亿</span></li>
+        <li>同花顺：机器人概念净流出 <span class="down">311.87亿</span>、成交4302.37亿</li>
+        <li>Wind实时监测（证券时报）：人形机器人板块获 <span class="up">逾54亿</span> 主力净流入——与上述方向相反，样本/算法不同不可混用</li>
+        <li>机器人概念 5日/10日主力仍小幅净流入，但 20日 <span class="down">-288.05亿</span> 未修复</li>
+      </ul>
+    </div>
   </div>
 </section>
 
-<div class="foot">
-  <p><b>免责声明</b>：以上内容基于公开数据和量化分析，仅供参考，不构成投资建议。市场有风险，投资需谨慎。任何投资决策应结合个人风险承受能力、资金状况和投资目标独立判断，必要时咨询持牌专业机构。过往表现不预示未来收益。</p>
-  <p>数据来源：neodata、westock-data、上海证券交易所、21财经、上海证券报·中国证券网、新华财经、东方财富、每日经济新闻、界面新闻/新浪财经、网易、搜狐、阿斯达克、21经济网、工信微报、商务部/海关总署公告及基金材料（详见各处标注）。行情时点：2026-12-21收盘；H30590官方估值：2026-12-18（最新可得）。媒体与研报转引均标注"需核实原文"，非一手来源。</p>
+<section>
+  <h2 class="sec">三、核心标的｜绿的独获资金，雷赛估值最低，宇树领跌</h2>
+  <div class="src">来源：westock-data 行情与资金流（主力=超大单+大单）、PE/PB 为 TTM/LF 口径，2026-12-22 收盘。</div>
+  <table>
+    <tr><th>标的</th><th>收盘(元)</th><th>涨跌幅</th><th>成交额/换手</th><th>主力净额</th><th>PE(TTM)/PB</th><th>总市值</th></tr>
+    <tr><td>雷赛智能 002979</td><td>58.41</td><td class="up">+0.07%</td><td>12.56亿 / 9.40%</td><td class="down">-0.03亿</td><td><strong>50.66×</strong> / 8.71×</td><td>184.62亿</td></tr>
+    <tr><td>绿的谐波 688017</td><td>305.68</td><td class="down">-0.05%</td><td>32.51亿 / 5.68%</td><td class="up">+1.01亿</td><td>366.80× / 15.49×</td><td>560.40亿</td></tr>
+    <tr><td>埃斯顿 002747</td><td>28.64</td><td class="down">-0.28%</td><td>16.49亿 / 7.24%</td><td class="down">-0.39亿</td><td>133.63× / 9.51×</td><td>277.33亿</td></tr>
+    <tr><td>宇树科技-W 688836</td><td>698.00</td><td class="down">-2.65%</td><td>17.72亿 / 8.22%</td><td class="down">-1.73亿</td><td>503.65× / 31.68×</td><td>2823.16亿</td></tr>
+  </table>
+  <div id="c4" class="chart"></div>
+  <div id="c5" class="chart" style="margin-top:8px"></div>
+  <div class="note">
+    <strong>资金质量与多日跟踪（westock fund flow）：</strong>雷赛近6日累计 <span class="up">+0.99亿</span>（12-21 +1.31亿后仅小幅 -0.03亿），PE 50.66×/PB 8.71× 四只最低，2026Q3归母净利2.99亿(+86.8%)匹配度最佳；绿的当日 +1.01亿（超大单+0.42亿、大单+0.59亿双正，中单-0.86亿），近4日 -0.17亿，近2日连续回补；埃斯顿近6日 +0.14亿但当日 -0.39亿、小单+0.79亿承接，2026Q3营收36.99亿(-2.96%)、资产负债率70.36%为杠杆最高；宇树当日 -1.73亿（超大单-1.32亿）、近4日累计 <span class="down">-8.36亿</span>，YTD +362.86%、流通市值仅210.01亿 vs 总市值2823.16亿，PE 503.65× 属显著高估与拥挤区（2026Q3归母净利3.87亿+270.5%）。<br>
+    <strong>抗跌：</strong>雷赛 ≈ 绿的 > 埃斯顿 > 宇树；<strong>资金质量：</strong>绿的 ≈ 雷赛 > 埃斯顿 > 宇树。
+  </div>
+</section>
+
+<section>
+  <h2 class="sec">四、H30590 估值｜PE 50.95×，窗口决定"高或低"</h2>
+  <div class="src">来源：中证指数公司官方估值 / neodata（数据日 2026-12-21）、每日经济新闻与券商ETF材料（截至 2026-12-22）。</div>
+  <div class="kpis" style="grid-template-columns:repeat(5,1fr)">
+    <div class="kpi"><div class="lab">PE-TTM（整体法含亏损）</div><div class="val">50.95×</div><div class="chg">12-21官方；12-22按-0.59%折算≈50.65×（非官方）</div></div>
+    <div class="kpi"><div class="lab">PE-TTM（剔负）</div><div class="val">43.08×</div><div class="chg">63成分中16只亏损</div></div>
+    <div class="kpi"><div class="lab">近5年分位</div><div class="val">56.4%</div><div class="chg">中位偏上（PB 4.12×/56.73%）</div></div>
+    <div class="kpi"><div class="lab">近10年分位（剔负）</div><div class="val down">71.67%</div><div class="chg">10年区间 23.09~62.16×</div></div>
+    <div class="kpi"><div class="lab">近2年分位（媒体）</div><div class="val up">18.43%</div><div class="chg">每经12-22，窗口效应</div></div>
+  </div>
+  <div id="c6" class="chart-sm" style="margin-top:12px"></div>
+  <div class="note">
+    <strong>口径必须区分：</strong>50.95× 为整体法含亏损（与剔除负值 43.08× 不可混用）；"近2年18.43%分位"因近2年PE基数抬升而显得低位，但换到近5年 56.4%、近10年剔负 71.67% 则处中位偏上。另有"近1年20%~80%正常区间（42.96~77.75×）"口径、机器人概念板块 PE(TTM) 32.33×/分位48.91%（聚源，12-21）属不同样本。同期中证全指 PE-TTM 19.09×/近10年53.41%，机器人指数相对全市场溢价约2.7倍。PEG 7.41、PS(TTM) 3.87×、股息率0.81%、风险溢价0.45%（12-21）。
+  </div>
+</section>
+
+<section>
+  <h2 class="sec">五、催化与判断｜物理AI突破+政策落地，但兑现仍在2027</h2>
+  <div class="src">来源：OpenAI/英伟达公开信息、工信部等九部门文件、证券时报/财联社/中国经营报/万联证券/中原证券研报（转引需核实原文），2026-12-11 至 12-22。</div>
+  <div class="cols">
+    <div class="box">
+      <h3>正向催化</h3>
+      <ul>
+        <li><strong>大脑突破：</strong>12-21 OpenAI 推出 Voyager 计划及首款模型 <strong>GPT-Ada</strong>，展示大模型操控机器人响应速度大幅提升；此前英伟达开源人形通用框架 <strong>SuperSONIC</strong>，GPT-6.3 Astra 第三方测评 AA-Robotics v0.1 达96分（+17）、灵巧手成功率86.7%（转引需核实原文）</li>
+        <li><strong>政策与标准：</strong>工信部等九部门《国家人形机器人产业标准体系建设指南(2026版)》落地（2028年至少100项标准）；5项行标12月起实施；《机器人产品标识码》20位一机一码 2027-02-01 实施，推动从"样机展示"迈向"可验收、可比价"</li>
+        <li><strong>产业与订单：</strong>国网约68亿/8500台集采、头部整机厂5亿级合同、智元估值超600亿且2026H1出货9700台、宇树超7000台；11月中国工业机器人产量94121台(+17.2%)、1-11月累计967733台(+30.1%)；12-22~23 苏州第三届具身智能与人形机器人创新峰会</li>
+        <li><strong>Optimus：</strong>2026年度股东大会锚定 <strong>2027Q4规模量产、2027年底外供</strong>、弗里蒙特年产100万设计、单机成本目标2~3万美元、长期约80%营收；Gen3周产数百台（约Q2的10倍）；马斯克称明年将在私人超充站清洁Cybercab</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>折价与风险</h3>
+      <ul>
+        <li><strong>大盘系统性风险：</strong>成交放量下跌+广度仅19%、双创击穿全部日均线，成长风格遭集中兑现（电子-206亿、通信-96亿）</li>
+        <li><strong>T链预期已消化：</strong>五洲新春/浙江荣泰/鸣志电器冲高回落，产能放量预期被持续交易，短期走势不确定性不利板块维持强趋势（财联社）</li>
+        <li><strong>估值与拥挤：</strong>H30590 PE-TTM 50.95×近10年71.67%分位；宇树PE 503.65×、PB 31.68×、YTD+362.86%；机器人概念20日主力 -288.05亿</li>
+        <li><strong>兑现节奏与外生扰动：</strong>产量≠销量≠利润，规模兑现在2027；12-29腿式机器人出口许可细则（许可管理非禁止）；美东12-21众议院通过《2026年出口管制现代化法案》，商务部12-22回应将坚决反制</li>
+      </ul>
+    </div>
+  </div>
+  <div class="tldr" style="margin-top:14px;border-left-color:var(--amber);margin-bottom:0">
+    <h2 style="color:var(--amber)">结论与验证清单</h2>
+    <p>今日机器人是<strong>大盘普跌中的相对抗跌与结构分化</strong>：物理AI模型与国家标准构成中期硬逻辑，但主力资金口径分歧、20日仍净流出、估值回中位偏上且 Optimus 兑现远在2027，<strong>不宜因单日冲高回落判逻辑证伪，也不宜追高题材小票与高PE整机</strong>。短期相对占优低PE、资金有承接的执行器/零部件（雷赛50.66×、绿的当日+1.01亿）；中期核心看订单→收入→利润的兑现分化。</p>
+    <p><strong>后续验证：</strong>① 沪深成交回升至2万亿、上涨家数回3000以上；② 主力资金连续3日同向且机器人概念20日转正；③ 12-29出口许可细则落地；④ Optimus 周产与良率、非预设真机演示；⑤ 国网集采/5亿级订单确认收入。</p>
+  </div>
+</section>
+
+<div class="disc">
+  <strong>免责声明</strong>：以上内容基于公开数据和量化分析，仅供参考，不构成投资建议。市场有风险，投资需谨慎。任何投资决策应结合个人风险承受能力、资金状况和投资目标独立判断，必要时咨询持牌专业机构。过往表现不预示未来收益。
 </div>
+<div class="foot">数据口径：A股红涨绿跌；指数/个股行情与资金为 2026-12-22 收盘（westock-data、neodata、上交所官网、Wind/同花顺/证券时报等），H30590 官方估值为 2026-12-21；研报与媒体转引数据已标注"需核实原文"，多口径分歧均保留。固定网址：https://www.moomlt.com/robot/</div>
 </div>
 <script>
-(function () {
-  var RED = '#c62828', GREEN = '#1b7f4b', BLUE = '#1e5b96', AMBER = '#b7791f';
-  function col(v) { return v > 0 ? RED : (v < 0 ? GREEN : '#94a3b8'); }
-  var base = {
-    backgroundColor: 'transparent',
-    textStyle: { fontFamily: 'PingFang SC, Microsoft YaHei, sans-serif' }
-  };
-  function mk(id, option) {
-    var el = document.getElementById(id);
-    if (el) { echarts.init(el).setOption(option); }
-  }
-  var idxName = ['上证指数', '深证成指', '创业板指', '科创50', '沪深300', '中证1000'];
-  var idxVal = [0.12, 1.03, 1.15, -1.04, -0.08, 2.10];
+(function(){
+var RED='#c62828', GREEN='#1b7f4b', BLUE='#1e5b96', AMBER='#b7791f', GREY='#94a3b8';
+function mk(id,opt){ var el=document.getElementById(id); if(!el) return; echarts.init(el).setOption(opt); }
+var base={ backgroundColor:'transparent', textStyle:{fontFamily:'Microsoft YaHei, sans-serif',color:'#14243d'}, tooltip:{trigger:'axis',axisPointer:{type:'shadow'}} };
+function merge(o){ return Object.assign({},base,o); }
 
-  mk('c1', Object.assign({}, base, {
-    title: { text: '主要指数当日涨跌幅（%）', left: 'center', textStyle: { fontSize: 15, color: '#14243d' } },
-    grid: { left: 60, right: 36, top: 52, bottom: 40 },
-    tooltip: { trigger: 'axis', formatter: '{b}: {c}%' },
-    xAxis: { type: 'category', data: idxName, axisLabel: { color: '#64748b', fontSize: 11, interval: 0 } },
-    yAxis: { type: 'value', min: -1.4, max: 2.4, axisLabel: { color: '#64748b', formatter: '{value}%' }, splitLine: { lineStyle: { color: '#eef2f7' } } },
-    series: [{ type: 'bar', barWidth: 34, data: idxVal.map(function (v) { return { value: v, itemStyle: { color: col(v) }, label: { show: true, position: v >= 0 ? 'top' : 'bottom', formatter: (v > 0 ? '+' : '') + v + '%', color: col(v), fontSize: 11 } }; }) }]
-  }));
+// 图1 四大指数涨跌幅
+mk('c1',merge({
+  title:{text:'四大指数当日涨跌幅（%）',left:'center',textStyle:{fontSize:14,color:'#14243d'}},
+  grid:{left:80,right:60,top:42,bottom:26},
+  xAxis:{type:'value',max:0,min:-4.2,axisLabel:{color:'#64748b',formatter:'{value}%'},splitLine:{lineStyle:{color:'#eef2f7'}}},
+  yAxis:{type:'category',data:['科创50','创业板指','深证成指','上证指数'],axisLabel:{color:'#334155'}},
+  series:[{type:'bar',barWidth:30,data:[
+    {value:-3.73,itemStyle:{color:GREEN}},{value:-3.40,itemStyle:{color:GREEN}},
+    {value:-1.95,itemStyle:{color:GREEN}},{value:-0.58,itemStyle:{color:GREEN}}
+  ],label:{show:true,position:'right',color:GREEN,fontWeight:600,formatter:'{c}%'}}]
+}));
 
-  mk('c2', Object.assign({}, base, {
-    title: { text: '市场广度：涨跌家数（只）', left: 'center', textStyle: { fontSize: 15, color: '#14243d' } },
-    grid: { left: 70, right: 40, top: 52, bottom: 40 },
-    tooltip: { trigger: 'axis', formatter: '{b}: {c} 只' },
-    xAxis: { type: 'category', data: ['上涨', '下跌', '涨停', '跌停'], axisLabel: { color: '#64748b' } },
-    yAxis: { type: 'value', name: '只', axisLabel: { color: '#64748b' }, splitLine: { lineStyle: { color: '#eef2f7' } } },
-    series: [{ type: 'bar', barWidth: 46, data: [
-      { value: 4713, itemStyle: { color: RED } }, { value: 775, itemStyle: { color: GREEN } },
-      { value: 92, itemStyle: { color: RED } }, { value: 18, itemStyle: { color: GREEN } }
-    ], label: { show: true, position: 'top', color: '#334155', fontSize: 12 } }]
-  }));
+// 图2 涨跌幅区间分布
+mk('c2',merge({
+  title:{text:'沪深A股涨跌幅区间分布（家）',left:'center',textStyle:{fontSize:14,color:'#14243d'}},
+  grid:{left:50,right:24,top:44,bottom:56},
+  xAxis:{type:'category',data:['跌停','跌>7%','跌5~7%','跌2~5%','跌0~2%','平盘','涨0~2%','涨2~5%','涨5~7%','涨>7%','涨停'],axisLabel:{color:'#64748b',interval:0,rotate:28,fontSize:10}},
+  yAxis:{type:'value',axisLabel:{color:'#64748b'},splitLine:{lineStyle:{color:'#eef2f7'}}},
+  series:[{type:'bar',barWidth:'68%',data:[
+    {value:29,itemStyle:{color:GREEN}},{value:145,itemStyle:{color:GREEN}},{value:298,itemStyle:{color:GREEN}},
+    {value:1751,itemStyle:{color:GREEN}},{value:2181,itemStyle:{color:'#7ab99a'}},
+    {value:98,itemStyle:{color:GREY}},
+    {value:759,itemStyle:{color:'#e59a9a'}},{value:219,itemStyle:{color:'#df6b6b'}},
+    {value:34,itemStyle:{color:RED}},{value:33,itemStyle:{color:RED}},{value:36,itemStyle:{color:RED}}
+  ],label:{show:true,position:'top',color:'#475569',fontSize:10}}]
+}));
 
-  mk('c3', Object.assign({}, base, {
-    title: { text: '机器人相关板块/指数当日涨跌幅（%）', left: 'center', textStyle: { fontSize: 15, color: '#14243d' } },
-    grid: { left: 64, right: 36, top: 52, bottom: 74 },
-    tooltip: { trigger: 'axis', formatter: '{b}: {c}%' },
-    xAxis: { type: 'category', data: ['人形机器人', '机器人概念', '执行器', 'H30590'], axisLabel: { color: '#64748b', fontSize: 10, interval: 0, rotate: 16 } },
-    yAxis: { type: 'value', min: 0, max: 4.2, axisLabel: { color: '#64748b', formatter: '{value}%' }, splitLine: { lineStyle: { color: '#eef2f7' } } },
-    series: [{ type: 'bar', barWidth: 44, data: [3.25, 2.78, 3.48, 3.43].map(function (v) { return { value: v, itemStyle: { color: col(v) }, label: { show: true, position: 'top', formatter: '+' + v + '%', color: col(v), fontSize: 11 } }; }) }]
-  }));
+// 图3 机器人板块多日主力资金（机器人概念）
+mk('c3',merge({
+  title:{text:'机器人概念板块 12月主力资金净额（亿元）',left:'center',textStyle:{fontSize:14,color:'#14243d'}},
+  grid:{left:56,right:24,top:44,bottom:52},
+  xAxis:{type:'category',data:['12-01','12-02','12-03','12-04','12-07','12-08','12-09','12-10','12-11','12-14','12-15','12-16','12-17','12-18','12-21','12-22'],axisLabel:{color:'#64748b',rotate:35,fontSize:10}},
+  yAxis:{type:'value',name:'亿元',axisLabel:{color:'#64748b'},splitLine:{lineStyle:{color:'#eef2f7'}}},
+  series:[{type:'bar',barWidth:'62%',data:[
+    -233.83,24.44,-157.19,-257.80,-112.99,121.85,-106.69,58.33,-114.28,38.99,13.96,43.67,24.62,-199.08,135.57,-164.50
+  ].map(function(v){return {value:v,itemStyle:{color:v>=0?RED:GREEN}};})}]
+}));
 
-  mk('c4', Object.assign({}, base, {
-    title: { text: '机器人板块主力资金多周期净额（亿元）', left: 'center', textStyle: { fontSize: 15, color: '#14243d' } },
-    grid: { left: 70, right: 40, top: 58, bottom: 46 },
-    tooltip: { trigger: 'axis' },
-    legend: { data: ['人形机器人', '机器人概念'], bottom: 6, textStyle: { color: '#64748b' }, itemWidth: 14, itemHeight: 8 },
-    xAxis: { type: 'category', data: ['当日', '近5日', '近10日', '近20日'], axisLabel: { color: '#64748b' } },
-    yAxis: { type: 'value', name: '亿元', axisLabel: { color: '#64748b' }, splitLine: { lineStyle: { color: '#eef2f7' } } },
-    series: [
-      { name: '人形机器人', type: 'bar', barWidth: 22, data: [81.59, 21.01, 13.32, -44.53].map(function (v) { return { value: v, itemStyle: { color: col(v) }, label: { show: true, position: v >= 0 ? 'top' : 'bottom', formatter: v, color: col(v), fontSize: 10 } }; }) },
-      { name: '机器人概念', type: 'bar', barWidth: 22, data: [135.57, -77.84, -231.61, -311.34].map(function (v) { return { value: v, itemStyle: { color: col(v), opacity: 0.55 }, label: { show: true, position: v >= 0 ? 'top' : 'bottom', formatter: v, color: col(v), fontSize: 10 } }; }) }
-    ]
-  }));
+// 图4 核心标的当日涨跌幅
+mk('c4',merge({
+  title:{text:'四只核心标的当日涨跌幅（%）',left:'center',textStyle:{fontSize:14,color:'#14243d'}},
+  grid:{left:90,right:64,top:42,bottom:26},
+  xAxis:{type:'value',min:-3.2,max:1.2,axisLabel:{color:'#64748b',formatter:'{value}%'},splitLine:{lineStyle:{color:'#eef2f7'}}},
+  yAxis:{type:'category',data:['宇树科技 688836','埃斯顿 002747','绿的谐波 688017','雷赛智能 002979'],axisLabel:{color:'#334155'}},
+  series:[{type:'bar',barWidth:28,data:[
+    {value:-2.65,itemStyle:{color:GREEN}},{value:-0.28,itemStyle:{color:GREEN}},
+    {value:-0.05,itemStyle:{color:GREEN}},{value:0.07,itemStyle:{color:RED}}
+  ],label:{show:true,position:'right',color:'#334155',fontWeight:600,formatter:'{c}%'}}]
+}));
 
-  var stkName = ['绿的谐波', '雷赛智能', '埃斯顿', '宇树科技'];
-  var stkChg = [6.14, 5.40, 4.86, 0.45];
-  var stkFlow = [1.06, 1.31, 0.39, -0.04];
+// 图5 核心标的当日主力净额与PE-TTM双轴
+mk('c5',merge({
+  title:{text:'核心标的当日主力净额（亿元，柱）与 PE-TTM（倍，折线）',left:'center',textStyle:{fontSize:14,color:'#14243d'}},
+  legend:{data:['主力净额','PE-TTM'],top:30,textStyle:{color:'#475569'}},
+  grid:{left:56,right:66,top:66,bottom:34},
+  xAxis:{type:'category',data:['宇树科技','绿的谐波','雷赛智能','埃斯顿'],axisLabel:{color:'#334155'}},
+  yAxis:[
+    {type:'value',name:'主力(亿)',axisLabel:{color:'#64748b'},splitLine:{lineStyle:{color:'#eef2f7'}}},
+    {type:'value',name:'PE(倍)',axisLabel:{color:'#64748b'},splitLine:{show:false}}
+  ],
+  series:[
+    {name:'主力净额',type:'bar',barWidth:36,data:[
+      {value:-1.73,itemStyle:{color:GREEN}},{value:1.01,itemStyle:{color:RED}},
+      {value:-0.03,itemStyle:{color:GREEN}},{value:-0.39,itemStyle:{color:GREEN}}
+    ],label:{show:true,position:'top',color:'#475569',fontSize:10}},
+    {name:'PE-TTM',type:'line',yAxisIndex:1,symbolSize:9,lineStyle:{color:AMBER,width:2},itemStyle:{color:AMBER},data:[503.65,366.80,50.66,133.63],label:{show:true,position:'top',color:AMBER,fontSize:10,formatter:'{c}×'}}
+  ]
+}));
 
-  mk('c5', Object.assign({}, base, {
-    title: { text: '核心标的：涨跌幅与主力净额', left: 'center', textStyle: { fontSize: 15, color: '#14243d' } },
-    grid: { left: 64, right: 70, top: 52, bottom: 42 },
-    tooltip: { trigger: 'axis' },
-    legend: { data: ['涨跌幅(%)', '主力净额(亿元)'], bottom: 6, textStyle: { color: '#64748b' }, itemWidth: 14, itemHeight: 8 },
-    xAxis: { type: 'category', data: stkName, axisLabel: { color: '#334155', fontSize: 11, interval: 0 } },
-    yAxis: [
-      { type: 'value', name: '涨幅%', min: -0.5, max: 7, axisLabel: { color: '#64748b' }, splitLine: { lineStyle: { color: '#eef2f7' } } },
-      { type: 'value', name: '亿元', min: -0.3, max: 1.6, axisLabel: { color: '#64748b' }, splitLine: { show: false } }
-    ],
-    series: [
-      { name: '涨跌幅(%)', type: 'bar', barWidth: 26, data: stkChg.map(function (v) { return { value: v, itemStyle: { color: col(v) } }; }) },
-      { name: '主力净额(亿元)', type: 'line', yAxisIndex: 1, symbolSize: 10, data: stkFlow.map(function (v) { return { value: v, itemStyle: { color: col(v) } }; }), lineStyle: { color: '#94a3b8', width: 2 }, label: { show: true, position: 'top', formatter: '{c}', color: '#334155', fontSize: 10 } }
-    ]
-  }));
-
-  var superBig = [1.2948, 0.8708, 0.5913, 0.0057];
-  var big = [-0.2357, 0.4399, -0.1987, -0.0478];
-  var mid = [-0.9712, -0.0845, -0.6447, 0.0537];
-
-  mk('c6', Object.assign({}, base, {
-    title: { text: '核心标的资金分档净额（亿元）', left: 'center', textStyle: { fontSize: 15, color: '#14243d' } },
-    grid: { left: 106, right: 60, top: 52, bottom: 46 },
-    tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' }, formatter: '{b}: {c} 亿元' },
-    legend: { data: ['超大单', '大单', '中单'], bottom: 6, textStyle: { color: '#64748b' }, itemWidth: 14, itemHeight: 8 },
-    xAxis: { type: 'value', min: -1.1, max: 1.4, axisLabel: { color: '#64748b' }, splitLine: { lineStyle: { color: '#eef2f7' } } },
-    yAxis: { type: 'category', data: stkName.slice().reverse(), axisLabel: { color: '#334155', fontSize: 12 } },
-    series: [
-      { name: '超大单', type: 'bar', barWidth: 14, data: superBig.slice().reverse().map(function (v) { return { value: v, itemStyle: { color: col(v) } }; }) },
-      { name: '大单', type: 'bar', barWidth: 14, data: big.slice().reverse().map(function (v) { return { value: v, itemStyle: { color: col(v) } }; }) },
-      { name: '中单', type: 'bar', barWidth: 14, data: mid.slice().reverse().map(function (v) { return { value: v, itemStyle: { color: col(v) } }; }) }
-    ]
-  }));
-
-  mk('c7', Object.assign({}, base, {
-    title: { text: 'H30590 PE-TTM 不同窗口历史分位（%）', left: 'center', textStyle: { fontSize: 15, color: '#14243d' } },
-    grid: { left: 76, right: 40, top: 52, bottom: 46 },
-    tooltip: { trigger: 'axis', formatter: '{b}: {c}%' },
-    xAxis: { type: 'category', data: ['近2年(12-21盘中)', '近5年(12-18官方)', '近10年(12-18官方)'], axisLabel: { color: '#64748b', fontSize: 10, interval: 0 } },
-    yAxis: { type: 'value', min: 0, max: 80, name: '分位%', axisLabel: { color: '#64748b', formatter: '{value}%' }, splitLine: { lineStyle: { color: '#eef2f7' } } },
-    series: [{ type: 'bar', barWidth: 54, data: [
-      { value: 15.05, itemStyle: { color: BLUE }, label: { show: true, position: 'top', formatter: '15.05%', color: BLUE, fontSize: 11 } },
-      { value: 50.83, itemStyle: { color: AMBER }, label: { show: true, position: 'top', formatter: '50.83%', color: AMBER, fontSize: 11 } },
-      { value: 67.27, itemStyle: { color: RED }, label: { show: true, position: 'top', formatter: '67.27%', color: RED, fontSize: 11 } }
-    ] }]
-  }));
+// 图6 H30590 PE-TTM 多窗口分位对比
+mk('c6',merge({
+  title:{text:'H30590 PE-TTM 历史分位：窗口差异（%）',left:'center',textStyle:{fontSize:14,color:'#14243d'}},
+  grid:{left:56,right:30,top:44,bottom:44},
+  xAxis:{type:'category',data:['近2年（媒体12-22）','近5年（官方12-21）','近1年区间下沿参考','近10年剔负（官方）'],axisLabel:{color:'#475569',interval:0,fontSize:10}},
+  yAxis:{type:'value',min:0,max:85,name:'分位%',axisLabel:{color:'#64748b',formatter:'{value}%'},splitLine:{lineStyle:{color:'#eef2f7'}}},
+  series:[{type:'bar',barWidth:52,data:[
+    {value:18.43,itemStyle:{color:BLUE},label:{show:true,position:'top',formatter:'18.43%',color:BLUE,fontSize:11}},
+    {value:56.40,itemStyle:{color:AMBER},label:{show:true,position:'top',formatter:'56.40%',color:AMBER,fontSize:11}},
+    {value:20.00,itemStyle:{color:GREY},label:{show:true,position:'top',formatter:'20%(区间下沿)',color:'#64748b',fontSize:10}},
+    {value:71.67,itemStyle:{color:RED},label:{show:true,position:'top',formatter:'71.67%',color:RED,fontSize:11}}
+  ]}]
+}));
 })();
 </script>
 </body>
